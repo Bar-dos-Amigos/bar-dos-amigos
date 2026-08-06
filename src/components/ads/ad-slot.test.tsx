@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
+import { ADSENSE_HOME_SLOT_ID } from "@/config/ads-config";
 import { AdSlot, canRenderAdSlot } from "./ad-slot";
 
 const enabledConfig = {
@@ -48,5 +49,20 @@ describe("AdSlot", () => {
 		);
 
 		expect(html).toBe("");
+	});
+
+	it("allows the approved home ad slot when eligible", () => {
+		expect(
+			canRenderAdSlot({
+				config: {
+					isProduction: true,
+					adUnitsEnabled: true,
+					clientId: "ca-pub-1860520355492237",
+				},
+				slot: ADSENSE_HOME_SLOT_ID,
+				eligible: true,
+				position: "after-projects",
+			}),
+		).toBe(true);
 	});
 });

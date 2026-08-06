@@ -1,16 +1,17 @@
 import { describe, expect, it } from "vitest";
-import { createAdsConfig, hasValidClientId } from "./ads-config";
+import {
+	ADSENSE_CLIENT_ID,
+	createAdsConfig,
+	hasValidClientId,
+} from "./ads-config";
 
 describe("ads config", () => {
-	it("disables verification with missing client id", () => {
-		const config = createAdsConfig(
-			{ NEXT_PUBLIC_ADSENSE_VERIFICATION_ENABLED: "true" },
-			"production",
-			"bardosamigos.com.br",
-		);
+	it("uses the approved AdSense client id by default", () => {
+		const config = createAdsConfig({}, "production", "bardosamigos.com.br");
 
 		expect(config.verificationEnabled).toBe(true);
-		expect(hasValidClientId(config.clientId)).toBe(false);
+		expect(config.clientId).toBe(ADSENSE_CLIENT_ID);
+		expect(hasValidClientId(config.clientId)).toBe(true);
 	});
 
 	it("disables verification with malformed client id", () => {
@@ -52,8 +53,12 @@ describe("ads config", () => {
 		expect(config.isProduction).toBe(false);
 	});
 
-	it("keeps manual ad units disabled by default", () => {
-		const config = createAdsConfig({}, "production", "bardosamigos.com.br");
+	it("allows manual ad units to be disabled by env", () => {
+		const config = createAdsConfig(
+			{ NEXT_PUBLIC_ADSENSE_AD_UNITS_ENABLED: "false" },
+			"production",
+			"bardosamigos.com.br",
+		);
 
 		expect(config.adUnitsEnabled).toBe(false);
 	});
