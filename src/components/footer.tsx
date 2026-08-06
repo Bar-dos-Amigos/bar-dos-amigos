@@ -61,6 +61,12 @@ export function Footer(): React.JSX.Element {
 					/>
 				</div> */}
 				<div className="flex flex-col items-center text-center gap-1 text-sm text-gray-700 dark:text-gray-300">
+					<a
+						href="/privacidade"
+						className="underline underline-offset-2 hover:text-primary transition-colors"
+					>
+						Politica de privacidade
+					</a>
 					<p>© 2025 Bar dos Amigos. Todos os direitos reservados.</p>
 					<p>
 						Desenvolvido por{" "}
