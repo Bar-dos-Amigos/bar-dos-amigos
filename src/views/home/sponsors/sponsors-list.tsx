@@ -3,25 +3,10 @@
 import Autoplay from "embla-carousel-autoplay";
 import useEmblaCarousel from "embla-carousel-react";
 import { useDotButton } from "./carousel-dots";
-import type { Sponsor } from "./sponsor.type";
 import { ProjectItem } from "./sponsor-item";
 
-export const sponsors: Sponsor[] = [
-	{
-		id: 1,
-		title: "Wolfoxy",
-		image: "/assets/sponsors/wolfoxy.avif",
-		description:
-			"Wolfoxy Ã© uma organizaÃ§Ã£o brasileira de e-sports dedicada a torneios da comunidade, com foco em jogos da Riot Games (LoL, VALORANT, TFT e LoR). Ativa hÃ¡ mais de 5 anos, conecta milhares de jogadores em competiÃ§Ãµes recorrentes e acessÃ­veis, fortalecendo a base competitiva no Brasil.",
-	},
-	{
-		id: 2,
-		title: "Star Seeds",
-		image: "/assets/sponsors/star-seeds.avif",
-		description:
-			"AlÃ©m de guilda em jogos mmorpg (atualmente no BPSR) somos uma comunidade de amigos que curtem games, animes e cultura geek. Contudo, em nosso discord, vocÃª encontrarÃ¡ nossas Subcomunidades: GACHAZONE - tudo sobre jogos gacha. E a ANIMEVERSE - tudo sobre animes, mangas e afins.",
-	},
-];
+export { sponsors } from "@/config/community";
+import { sponsors } from "@/config/community";
 
 export function SponsorList() {
 	const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [

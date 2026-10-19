@@ -1,3 +1,10 @@
+# Bar dos Amigos Online
+
+A operação editorial, o modelo Markdown, a prévia privada e o processo de publicação
+estão documentados em [docs/editorial.md](docs/editorial.md).
+
+Validação: `npm test`, `npm run test:editorial`, `npm run build`.
+
 Welcome to your new TanStack app! 
 
 # Getting Started
@@ -6,7 +13,7 @@ To run this application:
 
 ```bash
 pnpm install
-pnpm start
+pnpm dev
 ```
 
 # Building For Production
