@@ -7,17 +7,17 @@ export const projects: Project[] = [
 		id: 1,
 		title: "Guardian of Bravantus",
 		image: "/assets/projects/guardian-of-bravantus.avif",
-		topic: "Unity Enginer",
+		topic: "RPG em desenvolvimento",
 		description:
-			"MMORPG Plataforma, o jogo que vai revolucionar suas experiÃªncias de RPG! Estamos 15% avanÃ§ados, e embora estejamos em pausa, a empolgaÃ§Ã£o sÃ³ aumenta! Este projeto incrÃ­vel promete trazer uma imersÃ£o multiplayer Ãºnica, com progressÃ£o dinÃ¢mica e diversas estratÃ©gias vocÃª explorar e se divertir. Prepare-se para uma aventura Ã©pica!",
+			"Um RPG original do Bar dos Amigos, com exploração, evolução de personagem e desafios em um mundo de fantasia.",
 	},
 	{
 		id: 2,
 		title: "MythiCards",
 		image: "/assets/projects/mythic-cards.avif",
-		topic: "Roblox Studios",
+		topic: "Roblox Studio",
 		description:
-			"Confira este emocionante jogo no Roblox, onde vocÃª pode mergulhar em um universo de cartas inspirado nas mitologias do mundo! Estamos a apenas 80% da entrega do nosso MVP, e a fase de desenvolvimento a todo vapor! Junte-se a nÃ³s e faÃ§a parte dessa aventura incrÃ­vel como colaborador da comunidade!",
+			"Projeto de jogo de cartas inspirado em mitologias e criaturas fantásticas. Em desenvolvimento.",
 	},
 	{
 		id: 3,
@@ -25,7 +25,7 @@ export const projects: Project[] = [
 		image: "/assets/projects/festival-da-comunidade.avif",
 		topic: "Evento Comunidade",
 		description:
-			"Prepare-se para um evento incrÃ­vel que vai mergulhar vocÃª no universo tecnologia, design e games! Vamos explorar uma variedade de conteÃºdos emocionantes, com torneios eletrizantes e Ã³timas conversas ao vivo com pessoas vibrantes e cheias de energia! NÃ£o perca essa oportunidade Ãºnica!",
+			"Projeto de encontro voltado a games, tecnologia, design e cultura pop.",
 	},
 	{
 		id: 4,
@@ -34,7 +34,7 @@ export const projects: Project[] = [
 		imageAlt: "Capa do projeto Paldex Brasil",
 		topic: "Ferramenta Web",
 		description:
-			"Uma ferramenta em portuguÃªs para consultar Pals, elementos, fraquezas, vantagens de combate e informaÃ§Ãµes de acasalamento em Palworld.",
+			"Uma ferramenta em português para consultar Pals, elementos, fraquezas e informações de Palworld.",
 		url: "https://paldexbr.bardosamigos.com.br",
 		external: true,
 		linkLabel: "Conhecer o Paldex Brasil",
