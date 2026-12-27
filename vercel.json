@@ -4,6 +4,7 @@
   {"source":"/noticias","destination":"/noticias/index.html"},
   {"source":"/noticias/:slug","destination":"/noticias/:slug/index.html"},
   {"source":"/originais","destination":"/originais/index.html"},
+  {"source":"/redacao","destination":"/redacao/index.html"},
   {"source":"/privacidade","destination":"/privacidade/index.html"}
  ]
 }

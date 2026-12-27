@@ -9,12 +9,18 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as RedacaoRouteImport } from './routes/redacao'
 import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as OriginaisRouteImport } from './routes/originais'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as NoticiasIndexRouteImport } from './routes/noticias.index'
 import { Route as NoticiasSlugRouteImport } from './routes/noticias.$slug'
 
+const RedacaoRoute = RedacaoRouteImport.update({
+  id: '/redacao',
+  path: '/redacao',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PrivacidadeRoute = PrivacidadeRouteImport.update({
   id: '/privacidade',
   path: '/privacidade',
@@ -45,6 +51,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/originais': typeof OriginaisRoute
   '/privacidade': typeof PrivacidadeRoute
+  '/redacao': typeof RedacaoRoute
   '/noticias/$slug': typeof NoticiasSlugRoute
   '/noticias': typeof NoticiasIndexRoute
 }
@@ -52,6 +59,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/originais': typeof OriginaisRoute
   '/privacidade': typeof PrivacidadeRoute
+  '/redacao': typeof RedacaoRoute
   '/noticias/$slug': typeof NoticiasSlugRoute
   '/noticias': typeof NoticiasIndexRoute
 }
@@ -60,6 +68,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/originais': typeof OriginaisRoute
   '/privacidade': typeof PrivacidadeRoute
+  '/redacao': typeof RedacaoRoute
   '/noticias/$slug': typeof NoticiasSlugRoute
   '/noticias/': typeof NoticiasIndexRoute
 }
@@ -69,15 +78,23 @@ export interface FileRouteTypes {
     | '/'
     | '/originais'
     | '/privacidade'
+    | '/redacao'
     | '/noticias/$slug'
     | '/noticias'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/originais' | '/privacidade' | '/noticias/$slug' | '/noticias'
+  to:
+    | '/'
+    | '/originais'
+    | '/privacidade'
+    | '/redacao'
+    | '/noticias/$slug'
+    | '/noticias'
   id:
     | '__root__'
     | '/'
     | '/originais'
     | '/privacidade'
+    | '/redacao'
     | '/noticias/$slug'
     | '/noticias/'
   fileRoutesById: FileRoutesById
@@ -86,12 +103,20 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   OriginaisRoute: typeof OriginaisRoute
   PrivacidadeRoute: typeof PrivacidadeRoute
+  RedacaoRoute: typeof RedacaoRoute
   NoticiasSlugRoute: typeof NoticiasSlugRoute
   NoticiasIndexRoute: typeof NoticiasIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/redacao': {
+      id: '/redacao'
+      path: '/redacao'
+      fullPath: '/redacao'
+      preLoaderRoute: typeof RedacaoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/privacidade': {
       id: '/privacidade'
       path: '/privacidade'
@@ -134,6 +159,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   OriginaisRoute: OriginaisRoute,
   PrivacidadeRoute: PrivacidadeRoute,
+  RedacaoRoute: RedacaoRoute,
   NoticiasSlugRoute: NoticiasSlugRoute,
   NoticiasIndexRoute: NoticiasIndexRoute,
 }

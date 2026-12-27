@@ -6,12 +6,12 @@ describe("Catálogo editorial", () => {
 			"evo-brazil-2027",
 		));
 	it("filtra por categoria e permite limpar filtros", () => {
-		expect(searchArticles("", "Anime")).toHaveLength(2);
+		expect(searchArticles("", "Anime")).toEqual(articles.filter((a) => a.category === "Anime"));
 		expect(searchArticles("", "Todos")).toHaveLength(articles.length);
 	});
 	it("não duplica URLs nem aponta para vídeos ainda não publicados", () => {
 		expect(new Set(articles.map((a) => a.slug)).size).toBe(articles.length);
-		expect(articles.find((a) => a.category === "Originais")?.videoId).toBe(
+		expect(articles.find((a) => a.slug === "kaizoku-fragmentos-do-tempo-ep-01")?.videoId).toBe(
 			"T92UIdoOjNE",
 		);
 	});

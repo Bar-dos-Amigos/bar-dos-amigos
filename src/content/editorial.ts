@@ -6,6 +6,9 @@ export interface Article {
 	title: string;
 	summary: string;
 	date: string;
+	publishedAt?: string;
+	modifiedAt?: string;
+	imageCredit?: string;
 	image: string;
 	imageAlt: string;
 	videoId?: string;
