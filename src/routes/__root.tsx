@@ -13,7 +13,7 @@ export const Route = createRootRouteWithContext<MyRouterContext>()({
 		<>
 			<AdsenseScript />
 			<Header />
-			<main className="mx-auto px-4 py-2 w-full flex-1 my-12">
+			<main className="w-full flex-1">
 				<Outlet />
 			</main>
 			<Footer />

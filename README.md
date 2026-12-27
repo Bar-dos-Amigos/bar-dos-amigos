@@ -1,3 +1,15 @@
+# Portal editorial Bar dos Amigos
+
+A home editorial, a listagem de notícias, matérias individuais e BDA Originals são páginas do mesmo projeto React/Vite. O conteúdo fica em `src/content/articles.json`: título, categoria, data, resumo, capa local, fontes e ID opcional de vídeo público do YouTube. Para publicar novos conteúdos, edite o catálogo e gere o build; não inclua IDs de vídeos antes da publicação. O build gera HTML com metadados específicos, conteúdo estático e sitemap. Em deploys Vercel de preview, usa noindex e não carrega anúncios reais.
+
+## Publicidade
+
+A posição AdSense existente após os projetos e o banner de parceria foram preservados. As posições adicionais (banner superior e lateral de matéria) são somente marcadores na prévia, sem novos slots ativos; para ativá-las futuramente é preciso definir IDs, confirmar política/consentimento e testar na produção autorizada. Não adicione novos scripts de rastreamento nesta etapa.
+
+## Validação local
+
+Use `pnpm install --frozen-lockfile`, `pnpm build`, `pnpm test` e `pnpm serve`. O site atual permanece intacto enquanto essa branch estiver separada de main.
+
 Welcome to your new TanStack app! 
 
 # Getting Started

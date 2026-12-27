@@ -3,7 +3,7 @@ import { AnimatedSection } from "@/components/section";
 export function Ads(): React.JSX.Element {
 	return (
 		<AnimatedSection
-			itemID="sponsors"
+			itemID="patrocinio"
 			className="flex flex-col items-center gap-10 max-w-[1280px] mx-auto w-full"
 		>
 			<a

@@ -1,85 +1,59 @@
 import { SOCIAL_LINKS } from "@/config/constants";
-import { Button } from "./ui/button";
-
-export function Footer(): React.JSX.Element {
+export function Footer() {
 	return (
-		<footer className="border-t bg-background pb-14 md:pb-0">
-			<div className="max-w-[1280px] mx-auto px-4 py-8 flex flex-col items-center gap-8">
-				<a
-					className="flex flex-col items-center sm:items-start gap-2"
-					href="/"
-					title="Inicio"
-				>
-					<img src="/logo512.png" alt="Bar dos Amigos" className="w-12" />
-				</a>
-
-				<div className="flex flex-col items-center gap-3">
-					<div className="flex gap-4">
-						<Button variant="ghost" asChild>
-							<a
-								href={SOCIAL_LINKS.discord.href}
-								target="_blank"
-								rel="noopener noreferrer"
-								title="Entre no Discord"
-							>
-								<SOCIAL_LINKS.discord.icon size={28} />
-							</a>
-						</Button>
-						<Button variant="ghost" asChild>
-							<a
-								href={SOCIAL_LINKS.instagram.href}
-								target="_blank"
-								rel="noopener noreferrer"
-								title="Siga no Instagram"
-							>
-								<SOCIAL_LINKS.instagram.icon size={28} />
-							</a>
-						</Button>
-						<Button variant="ghost" asChild>
-							<a
-								href={SOCIAL_LINKS.stream.href}
-								target="_blank"
-								rel="noopener noreferrer"
-								title="Siga na Twitch"
-							>
-								<SOCIAL_LINKS.stream.icon size={28} />
-							</a>
-						</Button>
-					</div>
-				</div>
-
-				{/* Iframe do Discord */}
-				{/* <div className="flex justify-center sm:justify-end">
-					<iframe
-						src="https://discord.com/widget?id=SEU_SERVIDOR_ID&theme=light"
-						width="250"
-						height="300"
-						allowTransparency
-						frameBorder="0"
-						sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
-						className="rounded-md border border-gray-300 dark:border-gray-700"
-					/>
-				</div> */}
-				<div className="flex flex-col items-center text-center gap-1 text-sm text-gray-700 dark:text-gray-300">
-					<a
-						href="/privacidade"
-						className="underline underline-offset-2 hover:text-primary transition-colors"
-					>
-						Politica de privacidade
+		<footer className="portal-footer">
+			<div className="portal-shell portal-footer-grid">
+				<div>
+					<a href="/" className="portal-brand">
+						<img
+							src="/assets/editorial/bda-avatar.png"
+							alt=""
+							width="42"
+							height="42"
+						/>
+						<span>
+							bar dos{" "}
+							<strong>
+								amigos<span className="portal-dot">.</span>
+							</strong>
+						</span>
 					</a>
-					<p>© 2025 Bar dos Amigos. Todos os direitos reservados.</p>
 					<p>
-						Desenvolvido por{" "}
-						<a
-							href="https://jrdan.dev?utm_source=bardosamigos&utm_medium=footer&utm_campaign=credits"
-							target="_blank"
-							rel="noopener noreferrer"
-							className="underline underline-offset-2 hover:text-primary transition-colors"
-						>
-							jrdan.dev
-						</a>
+						Notícias, histórias e jogos. Um lugar para quem vive cultura pop.
 					</p>
 				</div>
+				<div>
+					<h3>Explore</h3>
+					<a href="/noticias">Notícias</a>
+					<a href="/originais">Originais</a>
+					<a href="/#projects">Studio</a>
+					<a href="/#eventos">Eventos</a>
+					<a href="/#sponsors">Parceiros</a>
+				</div>
+				<div>
+					<h3>Nas redes</h3>
+					{Object.values(SOCIAL_LINKS).map((s) => (
+						<a
+							key={s.name}
+							href={s.href}
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							<s.icon size={16} /> {s.name}
+						</a>
+					))}
+				</div>
+			</div>
+			<div className="portal-shell portal-footer-bottom">
+				<span>© 2026 Bar dos Amigos. Todos os direitos reservados.</span>
+				<a href="/privacidade">Política de privacidade</a>
+				<a
+					href="https://jrdan.dev?utm_source=bardosamigos&utm_medium=footer&utm_campaign=credits"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					Créditos: jrdan.dev
+				</a>
 			</div>
 		</footer>
 	);

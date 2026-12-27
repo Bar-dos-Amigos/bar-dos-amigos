@@ -19,7 +19,7 @@ export const sponsors: Sponsor[] = [
 		title: "Star Seeds",
 		image: "/assets/sponsors/star-seeds.avif",
 		description:
-			"AlÃ©m de guilda em jogos mmorpg (atualmente no BPSR) somos uma comunidade de amigos que curtem games, animes e cultura geek. Contudo, em nosso discord, vocÃª encontrarÃ¡ nossas Subcomunidades: GACHAZONE - tudo sobre jogos gacha. E a ANIMEVERSE - tudo sobre animes, mangas e afins.",
+			"Star Seeds é uma comunidade que reúne fãs de MMORPG, jogos gacha, animes e mangás.",
 	},
 ];
 

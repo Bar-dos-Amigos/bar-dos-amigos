@@ -1,8 +1,9 @@
 {
-	"rewrites": [
-		{
-			"source": "/ads.txt",
-			"destination": "/api/ads.txt"
-		}
-	]
+ "rewrites": [
+  {"source":"/ads.txt","destination":"/api/ads.txt"},
+  {"source":"/noticias","destination":"/noticias/index.html"},
+  {"source":"/noticias/:slug","destination":"/noticias/:slug/index.html"},
+  {"source":"/originais","destination":"/originais/index.html"},
+  {"source":"/privacidade","destination":"/privacidade/index.html"}
+ ]
 }
