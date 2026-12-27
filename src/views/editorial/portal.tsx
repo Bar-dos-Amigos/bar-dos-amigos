@@ -80,7 +80,7 @@ export function ArticleCard({ article }: { article: Article }) {
 			<div className="portal-card-copy">
 				<div className="portal-meta">
 					<Badge text={article.category} />
-					<time dateTime={article.date}>{dateLabel(article.date)}</time>
+					<time dateTime={article.publishedAt || article.date}>{dateLabel(article.date)}</time>
 				</div>
 				<h3>
 					<a href={url(article)}>{article.title}</a>
@@ -95,7 +95,7 @@ export function ArticleCard({ article }: { article: Article }) {
 }
 export function Hero() {
 	const main = articles[0];
-	const secondary = [articles[1], articles[3]];
+	const secondary = articles.slice(1, 3);
 	return (
 		<section aria-label="Destaques">
 			<div className="portal-intro">
@@ -123,13 +123,13 @@ export function Hero() {
 					<img src={main.image} alt={main.imageAlt} width="1280" height="720" />
 					<div className="portal-hero-overlay">
 						<div className="portal-meta">
-							<Badge text="Radar Anime" />
-							<span>ESPECIAL • VÍDEO</span>
+							<Badge text={main.category} />
+							<span>{main.videoId ? "VÍDEO" : "NOTÍCIA"}</span>
 						</div>
 						<h2>{main.title}</h2>
 						<p>{main.summary}</p>
 						<span className="portal-button">
-							Assistir e ler <ArrowRight size={17} />
+							{main.videoId ? "Assistir e ler" : "Ler matéria"} <ArrowRight size={17} />
 						</span>
 					</div>
 				</a>
@@ -224,7 +224,8 @@ export function ArticleBrowser({
 	);
 }
 export function SeriesFeature() {
-	const a = articles[1];
+	const a = articles.find((item) => item.slug === "kaizoku-fragmentos-do-tempo-ep-01");
+	if (!a) return null;
 	return (
 		<section className="portal-series portal-section" id="originais">
 			<div className="portal-series-art">
@@ -369,8 +370,8 @@ export function ArticleDetail({ article }: { article: Article }) {
 					<p className="portal-deck">{article.summary}</p>
 					<div className="portal-byline">
 						<span>
-							Redação Bar dos Amigos ·{" "}
-							<time dateTime={article.date}>{dateLabel(article.date)}</time>
+							<a href="/redacao">Redação Bar dos Amigos</a> ·{" "}
+							<time dateTime={article.publishedAt || article.date}>{dateLabel(article.date)}</time>
 						</span>
 						<button className="portal-read" type="button" onClick={share}>
 							<Share2 size={17} /> Compartilhar
@@ -400,6 +401,7 @@ export function ArticleDetail({ article }: { article: Article }) {
 							alt={article.imageAlt}
 						/>
 					)}
+					{article.imageCredit && <small>Imagem: {article.imageCredit}</small>}
 					<div className="portal-prose">
 						{article.sections.map((section) => (
 							<section key={section.title}>

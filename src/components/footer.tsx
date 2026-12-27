@@ -26,6 +26,7 @@ export function Footer() {
 					<h3>Explore</h3>
 					<a href="/noticias">Notícias</a>
 					<a href="/originais">Originais</a>
+					<a href="/redacao">Redação e contato</a>
 					<a href="/#projects">Studio</a>
 					<a href="/#eventos">Eventos</a>
 					<a href="/#sponsors">Parceiros</a>
