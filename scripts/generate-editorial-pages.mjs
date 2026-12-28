@@ -9,7 +9,8 @@ const preview=process.env.VERCEL_ENV==="preview";
 const esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
 const articleLink=a=>`<li><a href="/noticias/${esc(a.slug)}">${esc(a.title)}</a><p>${esc(a.summary)}</p></li>`;
 const list=items=>`<ul>${items.map(articleLink).join("")}</ul>`;
-const isNews=a=>a.category==="Anime"||a.category==="Games";
+// Category describes the topic; kind determines news eligibility.
+const isNews=a=>a.kind==="news";
 const published=a=>a.publishedAt||a.date;
 const recent=a=>{
  if(!isNews(a)) return false;

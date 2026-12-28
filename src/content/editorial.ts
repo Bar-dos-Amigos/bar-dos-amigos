@@ -1,8 +1,10 @@
 import data from "./articles.json";
 export type Category = "Anime" | "Games" | "Originais" | "Studio";
+export type EditorialKind = "news" | "analysis" | "studio" | "original" | "recap";
 export interface Article {
 	slug: string;
 	category: Category;
+	kind: EditorialKind;
 	title: string;
 	summary: string;
 	date: string;

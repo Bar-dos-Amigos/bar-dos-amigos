@@ -2,6 +2,7 @@
 	{
 		"slug": "godot-4-9-dev-1-renderizacao-paralela",
 		"category": "Games",
+		"kind": "news",
 		"title": "Godot 4.9 estreia em testes com renderização paralela ativada por padrão",
 		"summary": "A primeira prévia da engine, divulgada em 23 de dezembro, muda a configuração de novos projetos e traz novidades para a edição de jogos 3D. Entenda o impacto e os cuidados antes de migrar.",
 		"date": "2026-12-28",
@@ -48,6 +49,7 @@
 	{
 		"slug": "7-animes-de-2027",
 		"category": "Anime",
+		"kind": "news",
 		"title": "7 animes de 2027 que merecem sua atenção",
 		"summary": "Do retorno de grandes franquias a novas adaptações: confira nossa seleção para colocar no radar, sem spoilers.",
 		"date": "2026-12-27",
@@ -102,6 +104,7 @@
 	{
 		"slug": "kaizoku-fragmentos-do-tempo-ep-01",
 		"category": "Originais",
+		"kind": "original",
 		"title": "KAIZOKU: Fragmentos do Tempo | EP. 01",
 		"summary": "O fim antes do começo. Uma batalha entre dois guardiões revela que o passado guarda mais do que Kaizoku imagina.",
 		"date": "2026-12-27",
@@ -129,6 +132,7 @@
 	{
 		"slug": "3-animes-janeiro-2027",
 		"category": "Anime",
+		"kind": "news",
 		"title": "3 animes para colocar na lista em janeiro de 2027",
 		"summary": "Sekiro: No Defeat, Mashle e Shangri-La Frontier estão no radar do Bar. Veja o nosso vídeo rápido.",
 		"date": "2026-12-26",
@@ -164,6 +168,7 @@
 	{
 		"slug": "evo-brazil-2027",
 		"category": "Games",
+		"kind": "news",
 		"title": "Evo Brazil 2027: São Paulo recebe a comunidade dos jogos de luta",
 		"summary": "Reserve no calendário: a edição brasileira acontece de 26 a 28 de março no Expo Center Norte.",
 		"date": "2026-12-27",
@@ -193,6 +198,7 @@
 	{
 		"slug": "paldex-brasil",
 		"category": "Studio",
+		"kind": "studio",
 		"title": "Conheça o Paldex Brasil, nossa ferramenta para fãs de Palworld",
 		"summary": "Um guia em português para consultar criaturas, elementos e informações de combate e acasalamento.",
 		"date": "2026-12-27",
