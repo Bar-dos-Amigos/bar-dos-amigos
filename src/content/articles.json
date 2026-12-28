@@ -1,5 +1,51 @@
 [
 	{
+		"slug": "godot-4-9-dev-1-renderizacao-paralela",
+		"category": "Games",
+		"title": "Godot 4.9 estreia em testes com renderização paralela ativada por padrão",
+		"summary": "A primeira prévia da engine, divulgada em 23 de dezembro, muda a configuração de novos projetos e traz novidades para a edição de jogos 3D. Entenda o impacto e os cuidados antes de migrar.",
+		"date": "2026-12-28",
+		"image": "/assets/editorial/godot-4-9-dev-1.webp",
+		"imageAlt": "Card editorial sobre Godot 4.9 Dev 1, com diagrama conceitual de processamento paralelo de renderização e lógica",
+		"imageCredit": "Arte editorial original: Bar dos Amigos",
+		"sections": [
+			{
+				"title": "O que mudou na primeira prévia",
+				"body": "O Godot Engine encerrou seu calendário de lançamentos de 2026 com a versão 4.9 Dev 1, disponibilizada em 23 de dezembro, pouco depois da chegada da edição estável 4.8. O destaque técnico é a ativação, em projetos novos, de uma configuração que permite distribuir o processamento de renderização em uma thread separada. Jogos já existentes mantêm a configuração anterior, mas seus desenvolvedores podem habilitar a opção manualmente."
+			},
+			{
+				"title": "Por que isso importa para os jogos",
+				"body": "Em um jogo, a criação das imagens na tela disputa tempo de processamento com tarefas como inteligência dos personagens, colisões e regras de gameplay. A mudança permite sobrepor parte da preparação visual de um quadro ao processamento da lógica de outro. Pense em uma equipe que prepara o cenário enquanto outra organiza a próxima rodada de ações: as duas frentes podem trabalhar simultaneamente. Em projetos limitados pela CPU, a distribuição desse trabalho pode ajudar. Isso não transforma automaticamente um jogo pesado em um jogo leve: se o gargalo estiver na GPU, na memória ou em outra etapa, o resultado pode ser diferente. Não há, no anúncio, um ganho de desempenho universal garantido para todos os jogos."
+			},
+			{
+				"title": "Ferramentas para construir cenários",
+				"body": "A prévia também permite alinhar vários objetos 3D de uma vez com base em colisões, reorganizar as abas de código e de jogo na parte inferior do editor e ajustar a barra de rolagem do AnimationPlayer. Para uma equipe pequena, esses recursos podem reduzir tarefas repetitivas. Um designer que precisa distribuir elementos sobre um terreno, por exemplo, pode experimentar a novidade em uma cena de teste antes de adotá-la no mapa principal. A vantagem esperada é produtividade, não necessariamente qualidade visual superior."
+			},
+			{
+				"title": "Vale experimentar agora?",
+				"body": "A série 4.9 ainda está em desenvolvimento. O projeto mantém um registro de problemas relacionados à renderização em thread separada e a política de lançamentos estima a chegada da versão estável entre o segundo e o terceiro trimestres de 2027. Para quem já produz um jogo, a recomendação da redação é manter a versão de produção e criar uma cópia para experimentar a prévia. Compare a mesma cena, resolução e equipamento, observe a regularidade dos quadros e verifique se aparecem travamentos. Assim, é possível distinguir uma melhora real de uma diferença causada por outras configurações. A prévia está disponível no arquivo oficial de downloads do Godot."
+			}
+		],
+		"sources": [
+			{
+				"label": "Godot Engine: anúncio oficial da versão 4.9 Dev 1 (23/12/2026)",
+				"href": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/"
+			},
+			{
+				"label": "Godot Engine: política de lançamentos e versões suportadas",
+				"href": "https://docs.godotengine.org/en/stable/about/release_policy.html"
+			},
+			{
+				"label": "GitHub: registro de problemas da renderização paralela",
+				"href": "https://github.com/godotengine/godot/issues/126031"
+			},
+			{
+				"label": "Godot Engine: arquivo oficial de versões",
+				"href": "https://godotengine.org/download/archive/"
+			}
+		]
+	},
+	{
 		"slug": "7-animes-de-2027",
 		"category": "Anime",
 		"title": "7 animes de 2027 que merecem sua atenção",
