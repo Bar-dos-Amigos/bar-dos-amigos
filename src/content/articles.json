@@ -1,5 +1,48 @@
 [
 	{
+		"slug": "pokemon-go-ano-novo-2027-trocas-sortudas",
+		"category": "Games",
+		"kind": "news",
+		"title": "Pokémon GO inicia evento de Ano-Novo 2027 e amplia limite de trocas sortudas",
+		"summary": "O evento começa nesta terça-feira (29), com três caminhos de pesquisa, Pokémon festivos e uma mudança importante para quem guarda criaturas antigas. Veja os horários e o que priorizar.",
+		"date": "2026-12-29",
+		"image": "/assets/editorial/pokemon-go-ano-novo-2027.webp",
+		"imageAlt": "Arte editorial Radar Games com destaque para o novo limite de 55 Pokémon sortudos e o calendário do evento de Ano-Novo",
+		"imageCredit": "Arte editorial original: Bar dos Amigos",
+		"sections": [
+			{
+				"title": "Radar Games | A virada começa antes do réveillon",
+				"body": "O Pokémon GO recebe sua programação de Ano-Novo nesta terça-feira, 29 de dezembro. A celebração foi anunciada no dia 7 e tem início às 10h no horário local de cada jogador, terminando às 20h de 4 de janeiro. Embora os colecionadores tenham uma semana para procurar criaturas com trajes especiais, a alteração mais relevante para quem joga há anos ocorre em um horário diferente: às 15h de Brasília, começa a valer a ampliação do limite de Pokémon sortudos garantidos por troca."
+			},
+			{
+				"title": "Os Pokémon antigos ganham uma nova oportunidade",
+				"body": "A equipe do jogo elevou o limite cumulativo de 45 para 55 e passou a incluir criaturas guardadas desde 2021 ou de anos anteriores na regra de troca garantida, enquanto o limite não tiver sido alcançado. Isso não significa que todos os jogadores receberão 55 Pokémon novos: o número é o teto da garantia. Quem ainda tem criaturas desse período pode conversar com amigos e conferir as condições antes de realizar uma troca. Para quem retorna ao jogo nesta semana, vale olhar o estoque primeiro e aguardar as 15h de Brasília, quando a alteração entra em vigor."
+			},
+			{
+				"title": "Três rotas para escolher",
+				"body": "A pesquisa temporária permite seguir atividades diferentes conforme a preferência do jogador: arremessos curvos, visitas a Poképaradas ou capturas utilizando frutas. Entre as recompensas associadas às rotas estão, respectivamente, Mr. Mime de Galar, Gardevoir e Mamoswine. Abra, Aipom e Popplio terão maior probabilidade de aparecer em versões brilhantes nas pesquisas do evento, mas o encontro não é garantido. A escolha de uma rota pode ajudar a aproveitar tarefas que já fazem parte da sua rotina; lembre-se de concluir e resgatar as recompensas até o encerramento."
+			},
+			{
+				"title": "O que mais muda durante a semana",
+				"body": "Nas reides de uma estrela, voltam Pikachu, Jigglypuff e Hoothoot com acessórios festivos. Os ovos de dois quilômetros incluem espécies como Riolu, Togepi e Toxel, e a loja oferece duas peças de roupa de Ano-Novo sem cobrança. Também haverá tarefas temáticas de pesquisa de campo. Se você pretende jogar durante as festas, a dica da redação é escolher objetivos que caibam na sua rotina e consultar os horários dentro do aplicativo, sem precisar comprar itens ou manter o jogo aberto o tempo todo."
+			}
+		],
+		"sources": [
+			{
+				"label": "Pokémon GO: anúncio oficial do evento Ano Novo 2027 (7/12)",
+				"href": "https://pokemongo.com/pt-BR/news/new-years-2027"
+			},
+			{
+				"label": "Pokémon GO: índice oficial de notícias e datas de anúncio",
+				"href": "https://pokemongo.com/pt-BR/news"
+			},
+			{
+				"label": "Serebii: cobertura de dezembro de 2026",
+				"href": "https://serebii.net/news/2026/December.shtml"
+			}
+		]
+	},
+	{
 		"slug": "godot-4-9-dev-1-renderizacao-paralela",
 		"category": "Games",
 		"kind": "news",
