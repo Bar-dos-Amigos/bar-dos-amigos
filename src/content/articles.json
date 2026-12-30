@@ -1,5 +1,48 @@
 [
 	{
+		"slug": "asta-black-clover-perseveranca",
+		"category": "Anime",
+		"kind": "analysis",
+		"title": "Asta: quando perseverar é mais importante do que ter talento",
+		"summary": "Em Black Clover, o jovem sem magia desafia um mundo que mede o valor das pessoas pelo poder. O que sua trajetória ensina sobre comparação, fracasso e a coragem de recomeçar?",
+		"date": "2026-12-30",
+		"image": "/assets/editorial/asta-perseveranca.webp",
+		"imageAlt": "Capa editorial Além do Anime: Asta, a força de continuar, com tipografia dourada e branca sobre fundo azul escuro",
+		"imageCredit": "Arte editorial original: Bar dos Amigos",
+		"sections": [
+			{
+				"title": "Além do Anime | O peso de não ter o que todos têm",
+				"body": "Imagine crescer em um lugar onde a habilidade mais valorizada é justamente aquela que você não possui. É assim que Black Clover apresenta Asta: um jovem criado ao lado de Yuno que deseja alcançar o posto de Rei Mago, embora não tenha poder mágico. Nos primeiros episódios, a diferença entre os dois fica evidente. Enquanto Yuno demonstra aptidão natural, Asta precisa construir outras formas de enfrentar os desafios. Essa desigualdade é o ponto de partida para uma reflexão sobre o que fazemos quando nossas condições iniciais não correspondem às expectativas do mundo."
+			},
+			{
+				"title": "A comparação pode esconder o próprio progresso",
+				"body": "A rivalidade dos dois personagens é particularmente interessante porque eles compartilham um sonho, mas não dispõem das mesmas ferramentas. Se Asta medisse cada avanço apenas pela magia de Yuno, seu esforço pareceria inútil. Em vez disso, ele investe no treinamento físico e aprende a usar os recursos que encontra. A mensagem não é que devemos ignorar nossas limitações. É que reconhecer uma dificuldade não significa aceitar que ela seja a única medida do nosso valor. Quando comparamos apenas os resultados, deixamos de enxergar tudo o que foi necessário para chegar até eles."
+			},
+			{
+				"title": "Perseverar não é insistir da mesma maneira",
+				"body": "No início da série, após obter uma espada capaz de enfrentar magia, Asta volta a treinar para aprender a utilizá-la. Seu obstáculo não desaparece: ele muda a estratégia. A diferença é fundamental. Perseverança não precisa significar repetir uma tentativa até a exaustão. Às vezes, continuar exige descansar, pedir orientação, admitir que uma abordagem não funcionou ou procurar outra. Nenhuma dessas escolhas diminui a importância do objetivo. Pelo contrário: elas tornam a jornada possível."
+			},
+			{
+				"title": "Ninguém cresce completamente sozinho",
+				"body": "A relação com Yuno e o encontro com Yami no exame dos Cavaleiros Mágicos ajudam a mostrar outra dimensão dessa história. Mesmo diante de rejeição, Asta encontra pessoas que reconhecem possibilidades que outros não perceberam. Sua determinação importa, mas as oportunidades e os vínculos também fazem parte de seu desenvolvimento. É uma leitura mais humana da superação: esforço não garante que tudo dará certo, e quem precisa de ajuda não é menos capaz por isso."
+			},
+			{
+				"title": "A força de continuar",
+				"body": "Asta nos convida a trocar uma pergunta cruel — por que ainda não sou como aquela pessoa? — por outra mais útil: o que posso aprender a partir de onde estou? Nem todo sonho se concretiza exatamente como imaginamos, mas nossa identidade não precisa ficar presa ao primeiro fracasso. O mundo pode definir o que lhe falta. Não precisa definir quem você pode se tornar. Essa é a reflexão de hoje do Além do Anime."
+			}
+		],
+		"sources": [
+			{
+				"label": "Black Clover — perfil oficial de Asta",
+				"href": "https://bclover.jp/season1/character/character01.php"
+			},
+			{
+				"label": "TV Tokyo — sinopses oficiais dos episódios 1 a 10",
+				"href": "https://www.tv-tokyo.co.jp/anime/bclover_1st/episodes/index_17.html"
+			}
+		]
+	},
+	{
 		"slug": "pokemon-go-ano-novo-2027-trocas-sortudas",
 		"category": "Games",
 		"kind": "news",
