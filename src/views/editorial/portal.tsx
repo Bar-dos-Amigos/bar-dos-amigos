@@ -119,9 +119,11 @@ export function Hero() {
 				</div>
 			</div>
 			<div className="portal-hero-grid">
-				<a className="portal-hero-card" href={url(main)}>
-					<img src={main.image} alt={main.imageAlt} width="1280" height="720" />
-					<div className="portal-hero-overlay">
+				<a className="portal-hero-card" href={url(main)} aria-label={main.title}>
+					<div className="portal-hero-art">
+						<img src={main.image} alt={main.imageAlt} width="1280" height="720" />
+					</div>
+					<div className="portal-hero-copy">
 						<div className="portal-meta">
 							<Badge text={main.category} />
 							<span>{main.videoId ? "VÍDEO" : "NOTÍCIA"}</span>
@@ -135,9 +137,11 @@ export function Hero() {
 				</a>
 				<div className="portal-hero-side">
 					{secondary.map((a) => (
-						<a key={a.slug} className="portal-hero-small" href={url(a)}>
-							<img src={a.image} alt={a.imageAlt} width="1200" height="675" />
-							<div>
+						<a key={a.slug} className="portal-hero-small" href={url(a)} aria-label={a.title}>
+							<div className="portal-hero-art">
+								<img src={a.image} alt={a.imageAlt} width="1200" height="675" />
+							</div>
+							<div className="portal-hero-copy">
 								<Badge text={a.category} />
 								<h3>{a.title}</h3>
 								<span>
