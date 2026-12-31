@@ -1,5 +1,52 @@
 [
 	{
+		"slug": "celeste-pedir-ajuda-tambem-e-vencer",
+		"category": "Games",
+		"kind": "analysis",
+		"title": "Celeste: pedir ajuda também é uma forma de vencer",
+		"summary": "A escalada de Madeline transforma medo, erros e recomeços em uma reflexão sobre progresso. Como o design de Celeste nos ajuda a respeitar nosso próprio ritmo?",
+		"date": "2026-12-31",
+		"image": "/assets/editorial/celeste-pedir-ajuda.webp",
+		"imageAlt": "Ilustração oficial de Madeline de costas, olhando para a montanha Celeste sob um céu dourado.",
+		"imageCredit": "Ilustração do press kit oficial de Celeste — Matt Makes Games Inc.",
+		"sections": [
+			{
+				"title": "Além do Game | Uma montanha que vai além do desafio",
+				"body": "Celeste é um jogo de plataforma sobre Madeline, uma jovem que decide subir uma montanha. Saltos precisos, paredes e obstáculos fazem da escalada uma prova de habilidade. Mas a jornada também apresenta algo menos visível: as inseguranças que acompanham a protagonista. O jogo aproxima esses dois desafios, transformando o ato de tentar novamente em parte da história. Nesta análise, com leves spoilers, vamos olhar para o que essa relação diz sobre aceitar limites e reconhecer o próprio progresso."
+			},
+			{
+				"title": "O erro faz parte do caminho",
+				"body": "Em Celeste, uma sala pode exigir várias tentativas até que o jogador entenda o ritmo dos saltos e encontre o momento certo para usar o impulso no ar. A volta rápida ao início do trecho evita que cada falha se transforme em uma longa punição. Esse desenho cria espaço para experimentar. Um salto que antes parecia impossível pode se tornar familiar depois de algumas tentativas, sem que a montanha tenha ficado menor. O progresso está também no que aprendemos enquanto ainda não chegamos ao objetivo."
+			},
+			{
+				"title": "Não é preciso enfrentar tudo sozinho",
+				"body": "A história de Madeline ganha profundidade quando ela se depara com uma parte de si mesma que tenta impedi-la de avançar. O conflito permite uma leitura sobre medo e autocrítica: lutar contra cada insegurança como se fosse um inimigo pode consumir a energia necessária para continuar. A relação com Theo também mostra o valor de ter alguém por perto nos momentos difíceis. Em vez de apresentar a coragem como ausência de medo, o jogo valoriza a possibilidade de avançar apesar dele."
+			},
+			{
+				"title": "Acessibilidade também é uma decisão de design",
+				"body": "O Assist Mode oferece opções para ajustar a experiência, como a velocidade do jogo e a assistência ao impulso. As notas oficiais de atualização registram ainda ajustes de controle e efeitos visuais. É uma escolha de design que respeita diferentes necessidades sem apagar a jornada de Madeline. Para quem desenvolve jogos, Celeste mostra que um desafio pode ser exigente sem impor uma única maneira legítima de superá-lo. Para quem joga, lembra que adaptar as condições não invalida o esforço."
+			},
+			{
+				"title": "Respeitar o próprio ritmo",
+				"body": "Nem todo mundo vai subir a mesma montanha no mesmo tempo. E isso não significa que um caminho tenha menos valor que outro. Celeste convida a reconhecer os pequenos avanços, a descansar quando necessário e a aceitar apoio. A mensagem que fica para além da tela é simples: pedir ajuda também pode ser uma forma de vencer. Qual foi o jogo que mais mudou a sua maneira de lidar com desafios?"
+			}
+		],
+		"sources": [
+			{
+				"label": "Celeste — site oficial e descrição do jogo",
+				"href": "https://www.celestegame.com/"
+			},
+			{
+				"label": "Celeste — histórico oficial de atualizações e Assist Mode",
+				"href": "https://www.celestegame.com/changelog.html"
+			},
+			{
+				"label": "Celeste — press kit oficial (ilustração de capa)",
+				"href": "https://www.dropbox.com/sh/87lycjzncb0o9ns/AACcA3s5Uyzkeicn3-26qLBWa?dl=0"
+			}
+		]
+	},
+	{
 		"slug": "asta-black-clover-perseveranca",
 		"category": "Anime",
 		"kind": "analysis",
