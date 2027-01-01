@@ -1,5 +1,44 @@
 [
 	{
+		"slug": "pegue-um-bicho-pixel-roblox",
+		"category": "Studio",
+		"kind": "studio",
+		"title": "Pegue um Bicho Pixel: conheça o novo jogo brasileiro de coleção e batalhas no Roblox",
+		"summary": "Seu primeiro bicho. Seu primeiro duelo. Um mundo inteiro para descobrir. Conheça a proposta do novo projeto do Bar dos Amigos Studio, ainda em preparação para a abertura ao público.",
+		"date": "2027-01-01",
+		"image": "/assets/editorial/pegue-um-bicho-pixel-capa.webp",
+		"imageAlt": "Ilustração promocional de Pegue um Bicho, com um aventureiro, uma criatura aquática azul e uma criatura de fogo diante de dois ambientes.",
+		"imageCredit": "Arte de divulgação cedida pelo Bar dos Amigos Studio.",
+		"sections": [
+			{
+				"title": "Diário do Studio | Seu primeiro companheiro",
+				"body": "Como seria descobrir um mundo inteiro a partir do seu primeiro bichinho? Essa é a proposta de Pegue um Bicho Pixel, novo projeto brasileiro do Bar dos Amigos Studio para o Roblox. A aventura combina coleção de criaturas, estética pixel art e batalhas por turnos. O jogador poderá formar uma equipe com três bichos e experimentar diferentes combinações conforme avança. A descrição da experiência no Roblox já apresenta a formação de equipe, a coleção de criaturas e os duelos; a abertura ao público ainda precisa ser confirmada."
+			},
+			{
+				"title": "Batalhas que valorizam as escolhas",
+				"body": "A proposta de combate é escolher entre ataque, golpe elemental, guarda e habilidade especial, considerando as características de cada adversário. O planejamento prevê disputas em melhor de três rodadas e uma progressão que permite explorar estratégias diferentes com o mesmo time. Em vez de depender somente da força de um bicho, a ideia é que conhecer as relações entre os elementos e escolher o momento certo para agir faça diferença no duelo."
+			},
+			{
+				"title": "Seis regiões para descobrir",
+				"body": "O planejamento inicial reúne 30 criaturas distribuídas entre seis elementos: Planta, Água, Fogo, Terra, Angel e Abyss. Esses elementos inspiram ambientes distintos, como Floresta, Vulcão, Oceano, Deserto, Céu e Abyss. Os materiais de desenvolvimento mostram parte dos bichos e das regiões imaginadas pela equipe. Cada etapa da jornada foi pensada para oferecer novas criaturas e adversários, dando espaço para montar diferentes equipes e experimentar suas habilidades."
+			},
+			{
+				"title": "O que está sendo preparado",
+				"body": "Entre os sistemas previstos estão equipamentos para personalizar a equipe e a Torre Infinita, um desafio de progressão para depois da jornada principal. Uma oficina de fabricação e melhoria de itens está planejada para uma atualização posterior. A página do jogo também apresenta um tutorial e uma wiki de criaturas. O projeto foi concebido para celular e computador, e os conteúdos apresentados nesta prévia podem passar por ajustes antes da liberação."
+			},
+			{
+				"title": "Quando poderemos jogar?",
+				"body": "A previsão inicial de estreia é entre 1º e 2 de janeiro de 2027, sujeita à conclusão dos testes e ajustes finais. A página oficial da experiência já existe, mas ainda não confirmamos o acesso público nem as faixas etárias liberadas. Por isso, neste momento apresentamos o jogo como prévia, sem anunciar que está disponível para todos. Acompanhe o Diário do Studio para conferir a confirmação de lançamento e as novidades da primeira versão."
+			}
+		],
+		"sources": [
+			{
+				"label": "Pegue um Bicho — página oficial da experiência no Roblox",
+				"href": "https://www.roblox.com/games/82692173317096"
+			}
+		]
+	},
+	{
 		"slug": "celeste-pedir-ajuda-tambem-e-vencer",
 		"category": "Games",
 		"kind": "analysis",
