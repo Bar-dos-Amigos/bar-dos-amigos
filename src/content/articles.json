@@ -1,4 +1,59 @@
 [
+  {
+    "slug": "resumao-bar-02-01-2027",
+    "category": "Games",
+    "kind": "recap",
+    "title": "Resumão do Bar: Pokémon GO, Black Clover, Celeste e a prévia de Bicho Pixel",
+    "summary": "De uma novidade do Godot à perseverança de Asta, reúna os destaques de anime, games e desenvolvimento publicados entre 28 de dezembro e 1º de janeiro.",
+    "date": "2027-01-02",
+    "image": "/assets/editorial/resumao-bar-2027-01-02.webp",
+    "imageAlt": "Capa do primeiro Resumão do Bar de 2027, com Godot, Pokémon GO, Black Clover, Celeste e Bicho Pixel.",
+    "imageCredit": "Arte editorial original: Bar dos Amigos.",
+    "sections": [
+      {
+        "title": "Resumão do Bar | Cinco pautas para começar 2027",
+        "body": "A primeira semana editorial da virada de ano passou por novidades de tecnologia dos games, uma mudança importante para colecionadores de Pokémon GO, duas reflexões sobre superar dificuldades e uma prévia do jogo que está sendo desenvolvido pelo nosso estúdio. Se você perdeu alguma matéria, reunimos aqui os destaques publicados entre 28 de dezembro e 1º de janeiro. Os links para os textos completos estão ao final."
+      },
+      {
+        "title": "Godot 4.9: o que muda para quem desenvolve",
+        "body": "A primeira versão de testes do Godot 4.9 ativa a renderização em thread separada nos novos projetos. É uma possibilidade de melhorar o aproveitamento do processador em determinadas situações, não uma promessa universal de mais desempenho. A prévia também reúne melhorias no editor 3D. Para equipes que já trabalham em um jogo, a recomendação segue sendo experimentar em uma cópia e preservar a versão estável usada em produção."
+      },
+      {
+        "title": "Pokémon GO: ainda dá tempo de aproveitar o evento",
+        "body": "A atualização de 29 de dezembro aumentou de 45 para 55 o limite cumulativo de Pokémon sortudos garantidos por troca. Criaturas guardadas desde 2021 ou de anos anteriores entram nas condições da garantia, até alcançar esse teto. A pesquisa temporária de Ano-Novo oferece três percursos diferentes e termina em 4 de janeiro, às 20h no horário local. Esse prazo vale para o evento e a pesquisa, não para o aumento do limite de trocas. Quem ainda não resgatou as recompensas tem o fim de semana para concluir suas tarefas."
+      },
+      {
+        "title": "Além do Anime e Além do Game: duas maneiras de avançar",
+        "body": "Em Black Clover, Asta cresce sem a magia que define o prestígio de sua sociedade. Sua trajetória inspira uma reflexão sobre perseverar sem transformar a comparação com outras pessoas na medida do próprio valor. Em Celeste, a escalada de Madeline propõe outra maneira de entender a superação: recomeçar, aceitar as próprias dificuldades e reconhecer que pedir ajuda também faz parte do progresso. Os dois textos mostram que histórias e mecânicas podem chamar nossa atenção para experiências que ultrapassam a tela."
+      },
+      {
+        "title": "Diário do Studio: conheça Pegue um Bicho Pixel",
+        "body": "Nesta sexta-feira apresentamos a proposta de Pegue um Bicho Pixel, projeto brasileiro de coleção de criaturas e batalhas por turnos para Roblox. A ideia é formar equipes de três bichos, explorar elementos e experimentar estratégias de combate. O jogo está em preparação e a abertura ao público ainda será confirmada. Acompanhe o Diário do Studio para as próximas novidades. E conte para nós: qual dessas pautas mais chamou sua atenção nesta semana?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Godot 4.9 Dev 1: renderização paralela",
+        "href": "https://bardosamigos.com.br/noticias/godot-4-9-dev-1-renderizacao-paralela"
+      },
+      {
+        "label": "Pokémon GO: Ano-Novo e trocas sortudas",
+        "href": "https://bardosamigos.com.br/noticias/pokemon-go-ano-novo-2027-trocas-sortudas"
+      },
+      {
+        "label": "Além do Anime: a perseverança de Asta",
+        "href": "https://bardosamigos.com.br/noticias/asta-black-clover-perseveranca"
+      },
+      {
+        "label": "Além do Game: pedir ajuda em Celeste",
+        "href": "https://bardosamigos.com.br/noticias/celeste-pedir-ajuda-tambem-e-vencer"
+      },
+      {
+        "label": "Diário do Studio: Pegue um Bicho Pixel",
+        "href": "https://bardosamigos.com.br/noticias/pegue-um-bicho-pixel-roblox"
+      }
+    ]
+  },
 	{
 		"slug": "pegue-um-bicho-pixel-roblox",
 		"category": "Studio",
